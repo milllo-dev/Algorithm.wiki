@@ -1,2 +1,2 @@
 ### Algorithm
-[Recursion]()
+[Recursion](https://github.com/milllo-dev/Algorithm/wiki/Recursion)
