@@ -1,5 +1,3 @@
 # Algorithm
 
-# LeetCode
-## Recursion
-- 131. Palindrome
+## 알고리즘 학습하기
